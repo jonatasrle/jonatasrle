@@ -74,6 +74,10 @@ Alongside technical projects, I've led teams and initiatives connecting students
 
 🎲 I enjoy **tabletop role-playing games** and ✍️ **writing fiction**. 🎧 I'm also a **big hip-hop fan**.
 
+<p>
+  <img src="assets/hip-hop-turntable.gif" width="380" alt="Animated vinyl turntable and equalizer in black and red — a nod to my love of hip-hop." />
+</p>
+
 ---
 
 <p align="center">
