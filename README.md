@@ -74,13 +74,6 @@ Alongside technical projects, I've led teams and initiatives connecting students
 
 🎲 I enjoy **tabletop role-playing games** and ✍️ **writing fiction**. 🎧 I'm also a **big hip-hop fan**.
 
-<p>
-  <a href="https://giphy.com/gifs/interscope-future-kendrick-lamar-fjypVyB8boLiAdhtIN">
-    <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdG9kNmRxN253bHB6a3VwODNzeWVmc2ZmdGg5YzYwemp1bTJtM3I5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fjypVyB8boLiAdhtIN/giphy.gif" width="340" alt="Kendrick Lamar in a music video — GIF shared by Interscope Records on GIPHY." />
-  </a><br />
-  <sub>Kendrick Lamar · <a href="https://giphy.com/gifs/interscope-future-kendrick-lamar-fjypVyB8boLiAdhtIN">via GIPHY</a></sub>
-</p>
-
 ---
 
 <p align="center">
