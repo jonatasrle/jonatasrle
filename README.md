@@ -16,47 +16,61 @@
 
 ### 👋 About me
 
-**From AI systems to the hardware that powers them.**
+**From AI workloads to the hardware that executes them.**
 
-I'm **Jônatas Eduardo**, an Electronic Engineering student at **UFCIRJ** and an Electronics Technician. My background combines **applied AI projects, Python development and technical leadership through IEEE**.
+I'm **Jônatas Eduardo**, an Electronic Engineering student at **UFCIRJ** and an Electronics Technician. I work with **applied AI, Python development and digital hardware**, exploring how intelligent systems are built, verified and executed.
 
-Since joining IEEE in 2024, I've worked on projects involving **generative AI, natural language processing, retrieval-augmented generation, multi-agent systems and computer vision**. That experience shapes my interest in how intelligent systems are built and how their computational demands translate into hardware.
+My experience ranges from language models, retrieval-augmented generation and computer vision to **VHDL RTL design, functional verification and logic synthesis**. Through IEEE, I've also led technical communities and multidisciplinary teams.
 
-My career focus is **AI Accelerator Architecture**: connecting AI workloads with digital design, parallel computation, memory systems and hardware–software co-design.
+I'm pursuing **AI Accelerator Architecture**, with a particular interest in hardware–software co-design, parallel computation and the architectural trade-offs behind efficient AI workloads.
 
-### 🧠 Applied AI experience
+---
 
-Through technical projects at the **IEEE CEFET/RJ Student Branch**, I've contributed to:
+<h3><img src="assets/inline-chip.gif" width="26" height="26" alt="" /> Digital hardware & computer architecture</h3>
 
-| Project / area | Technical work |
+I'm building a portfolio of synthesizable RTL components, progressing from combinational datapaths to sequential circuits and control logic. Each project emphasizes implementation, verification and analysis of the resulting hardware.
+
+| Project | Technical work & results |
 | :--- | :--- |
-| 🤖 **AVIR · Generative AI & NLP** | Development of a virtual assistant using language models and **RAG** to retrieve information from IEEE documents and support access to internal knowledge and processes. |
-| 🔗 **Multi-agent automation** | Development of AI-based automation with **Python and multi-agent systems**, supporting internal workflows and reducing repetitive tasks. |
-| ⚽ **Robot soccer · Computer vision** | Work on **YOLOv8-based computer vision** for a robot soccer project, connecting visual perception with robotics and hardware–software integration. |
+| ⚡ **[8-bit ALU](https://github.com/jonatasrle/8bits-alu)** | Combinational VHDL RTL with interchangeable ripple-carry and segmented carry-lookahead adders. **1,179,730 simulation test cases**; comparison of mapped cell counts and topological path lengths using Yosys/ABC. |
+| 🔁 **[Parameterizable Up/Down Counter](https://github.com/jonatasrle/programmable-counter)** | Sequential VHDL RTL with synchronous reset, enable and bidirectional counting. Exhaustive state-traversal simulation and SAT-based verification of the one-clock transition property for **all widths from 1 to 16 bits**. |
 
 <p align="center">
-  <kbd>Python</kbd> &nbsp; <kbd>Generative AI</kbd> &nbsp; <kbd>LLMs</kbd> &nbsp; <kbd>RAG</kbd> &nbsp; <kbd>NLP</kbd><br /><br />
-  <kbd>Multi-agent Systems</kbd> &nbsp; <kbd>Computer Vision</kbd> &nbsp; <kbd>YOLOv8</kbd>
+  <kbd>VHDL</kbd> &nbsp; <kbd>RTL Design</kbd> &nbsp; <kbd>FPGA</kbd> &nbsp; <kbd>GHDL</kbd><br /><br />
+  <kbd>Functional Verification</kbd> &nbsp; <kbd>Formal Verification (SAT)</kbd> &nbsp; <kbd>Yosys</kbd> &nbsp; <kbd>Logic Synthesis</kbd>
 </p>
 
 ---
 
-<h3><img src="assets/inline-chip.gif" width="26" height="26" alt="" /> Connecting AI and hardware</h3>
+### 🧠 Applied AI & machine learning
 
-Working on AI systems motivates me to understand the architecture beneath their execution: how matrix operations map to compute units, how memory bandwidth limits performance, and how data reuse and numerical precision affect efficiency.
+I develop AI applications that connect machine learning with practical problems, from visual perception to reasoning over structured and unstructured data.
 
-My hardware background includes **academic experience with VHDL and FPGA**. I'm extending that work toward **RTL design, processor microarchitecture and AI accelerators**, with particular interest in:
+| Project | Technical work |
+| :--- | :--- |
+| 🌊 **[NEREID](https://github.com/jonatasrle/NEREID)** | Underwater marine-debris detection using YOLOv8n and transfer learning, with dataset preparation, model training, evaluation and video inference. |
+| 🔎 **[QueryLens](https://github.com/jonatasrle/querylens)** | Modular Text-to-SQL agent using Gemini, LangChain, dynamic example retrieval and read-only SQLite tools, with traceable SQL execution and result-based evaluation. |
+| 🤖 **AVIR · Generative AI & NLP** | Virtual assistant developed through IEEE, using language models and RAG to retrieve internal knowledge and support organizational processes. |
+| 🔗 **Multi-agent automation** | Python-based AI automation supporting internal IEEE workflows and reducing repetitive tasks. |
+| ⚽ **Robot soccer · Computer vision** | YOLOv8-based computer vision for a robotics project, connecting visual perception with hardware–software integration. |
+
+<p align="center">
+  <kbd>Python</kbd> &nbsp; <kbd>Deep Learning</kbd> &nbsp; <kbd>Computer Vision</kbd> &nbsp; <kbd>YOLOv8</kbd><br /><br />
+  <kbd>Generative AI</kbd> &nbsp; <kbd>LLMs</kbd> &nbsp; <kbd>RAG</kbd> &nbsp; <kbd>LangChain</kbd> &nbsp; <kbd>NLP</kbd>
+</p>
+
+---
+
+### ⚙️ Connecting AI and hardware
+
+My long-term focus is understanding how AI algorithms map onto the hardware that runs them: how compute units process tensors, how memory limits performance and how data reuse and numerical precision affect efficiency.
 
 | Focus | Engineering interests |
 | :--- | :--- |
-| ⚙️ **Compute** | MAC units, matrix multiplication, parallel datapaths and systolic arrays. |
-| 💾 **Data movement** | Memory hierarchies, dataflow, bandwidth and data reuse. |
-| 🧮 **AI workloads** | Neural-network inference, quantization and hardware–software co-design. |
-| 📐 **Architecture trade-offs** | Performance, power, area, latency and throughput. |
-
-<p align="center">
-  <kbd>VHDL</kbd> &nbsp; <kbd>FPGA</kbd> &nbsp; <kbd>RTL</kbd> &nbsp; <kbd>Computer Architecture</kbd>
-</p>
+| **Compute** | MAC units, matrix multiplication, parallel datapaths and systolic arrays. |
+| **Data movement** | Memory hierarchies, dataflow, bandwidth and data reuse. |
+| **AI workloads** | Neural-network inference, quantization and hardware–software co-design. |
+| **Architecture trade-offs** | Performance, power, area, latency and throughput. |
 
 ---
 
